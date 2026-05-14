@@ -1,0 +1,89 @@
+#title {
+	font-weight: 700;
+	font-size: 48px;
+	color: #30CBC2;
+
+	display: inline;
+	margin-right: 40px;
+}
+
+.navigation {
+	font-weight: 700;
+	font-size: 24px;
+	color: #8D81FF;
+	text-decoration: none;
+	margin-right: 20px;
+	padding-left: 10px;
+}
+
+#active {
+	color: #4E6FAE;
+}
+
+.date {
+	width: 50px;
+	height: 50px;
+	background-color: #5012D5;
+	color: #84FF81;
+	font-size: 24px;
+	text-align: center;
+	margin-left: 8px;
+}
+
+.month {
+	font-size: 24px;
+	font-weight: 400;
+	color: #8D81FF;
+	margin-left: 8px;
+}
+
+h2 {
+	font-size: 20px;
+	font-weight: 700;
+	color: #4E6FAE;
+	margin-left: 8px;
+}
+
+.content {
+	margin-top: 13px;
+	margin-left: 8px;
+	}	
+
+
+.img1 {
+	float: left;
+	width: 447px;
+	height: 280px;
+	margin-right: 40px;
+	}
+
+.img2 {
+	width: 447px;
+	height: 280px;
+	margin-right: 40px;
+}
+
+.text {
+	font-size: 16px;
+	font-weight: 400;
+	color: #4E6FAE;
+}
+
+
+#fb {
+	width: 50px;
+	height: 50px;
+}
+
+#line {
+	width: 2px;
+	height: 50px;
+	background-color: #5012D5;
+	display: inline-block;
+	margin: 0 20px;
+}
+
+#yt {
+	width: 71px;
+	height: 49px;
+}

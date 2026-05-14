@@ -1,0 +1,85 @@
+#title {
+	font-weight: 700;
+	font-size: 48px;
+	color: #30CBC2;
+	display: inline;
+	margin-right: 40px;
+}
+
+.navigation {
+	font-weight: 700;
+	font-size: 24px;
+	color: #8D81FF;
+	text-decoration: none;
+	margin-right: 20px;
+	padding-left: 10px;
+}
+
+#active {
+	color: #4E6FAE;
+}
+
+.info {
+	align-items: center;
+}
+
+.rectangle {
+    width: 1340px;
+    height: 735px;
+    background-color: #E7E7E7;
+    box-sizing: border-box;
+    margin: 50px auto; 
+    
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;           
+    padding: 0 50px;               
+}
+
+.texts {
+    /* We can remove the top padding now because 'align-items: center' 
+       on the parent handles the vertical positioning */
+    padding: 0; 
+}
+
+#contact_info {
+    font-weight: 700;
+    font-size: 36px;
+    color: #4E6FAE;
+    margin: 0;
+}
+
+#grey {
+    font-weight: 400;
+    font-size: 20px;
+    color: #7E8898;
+    margin-top: 20px; 
+    display: block; 
+}
+
+#black {
+	color: #3F4145;
+}
+
+iframe {
+	width: 944px;
+	height: 549px;
+}
+
+#fb {
+	width: 50px;
+	height: 50px;
+}
+
+#line {
+	width: 2px;
+	height: 50px;
+	background-color: #5012D5;
+	display: inline-block;
+	margin: 0 20px;
+}
+
+#yt {
+	width: 71px;
+	height: 49px;
+}
